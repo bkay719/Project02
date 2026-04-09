@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+    <head>
+        <title>Italian Family Pizza</title>
+         <link rel="stylesheet" href="styles.css"
+    </head>
+    <body>
+            <div class="container">
+                <div class="item1">
+                    <h2>Business Info</h2>
+                    <p>
+                        Italian Family Pizza<br>
+                        Address:1701 Benjamin Franklin Pkwy, Philadelphia, PA 19103<br>
+                        Phone Number:+1-215-801-5198
+                    </p>
+                </div>
+                <div class="item2">
+                    <h2>Pizza Menu</h2>
+                    <h3>Pizza</h3>
+                    <p>
+                        <h3>Small 12" Large 30"</h3>
+                        <h3>Cheese - Sm $12.50 / LG $30.00</h3>
+                        <img src="cheese pizza.jpg">
+                        <h3>Tomato Pie - $12.50 / LG $30.00</h3>
+                        <p>Homemade Red Sauce, Olive Oil, & Peccorrino</p><br>
+                        <p>Could Not Find Image</p>
+                        <h3>Margherita - Sm $15.00 / LG $40.00</h3>
+                        <p>Homemade Red Sauce, Fresh Wet Mozzarella & Basil</p>
+                        <img src="margherita pizza.jpg">
+                        <h3>White - Sm $13.00 / LG $31.00</h3>
+                        <p>Mozzarella, Ricotta & Olive Oil</p>
+                        <img src="white pizza.jpg" width="75%">
+                        <h3>The Meatball - Sm $16.00 / LG $40.00</h3>
+                        <p>Mozzarella, Ricotta & Olive Oil</p>
+                        <img src="meatball pizza.jpg">
+                        <h3>The Sicilian - $25.00</h3>
+                        <p>One Size 16" Thick Dough, Mozzarella Cheese & Homemade Red Sauce</p>
+                        <img src="the sicilian.jpg">
+                    </p>
+                    <h3>Toppings</h3>
+                    <p>
+                        Small $2.50 each / Large $4.75 each / Sicilian $3.50 each<br>
+                        Sweet Sausage, Pepperoni, Fresh Mushrooms, Green Bell Peppers, Onions, Roasted Red Peppers,
+                        Hot Cherry Peppers, Black Olives, Kalamata Olives, Fresh Minced Garlic, Ricotta Cheese, Anchovies, Clams, Fresh Basil, Artichoke, Extra Cheese
+                    </p>
+                </div>
+                <div class="item3">
+                    <h2>Order</h2>
+                    <form action="https://formspree.io/f/xojpzooy" method="POST">
+                        <label for="pizza">Pizza</label><br>
+                        <select id="course" name="course" size="5" multiple>
+                            <option value="" disabled selected>Choose a Pizza</option>
+                            <option value="cheese">Cheese</option>
+                            <option value="tomato">Tomato Pie</option>
+                            <option value="marg">Margherita</option>
+                            <option value="white">White</option>
+                            <option value="meat">The Meatball</option>
+                            <option value="sicily">The Sicilian</option>
+                        </select><br><br>
+                        <label for="size">Size</label><br>
+                            <input type="radio" id="size" name="size">Small<br>
+                            <input type="radio" id="size" name="size">Large<br>
+                            <input type="radio" id="size" name="size">Sicilian(Only Select if your Pizza choice is The Sicilian)<br><br>
+                        <label for="topping[]">Toppings</label><br>
+                            <input type="checkbox" id="topping[]" name="sweet">Sweet Sausage<br>
+                            <input type="checkbox" id="topping[]" name="pepp">Pepperoni<br>
+                            <input type="checkbox" id="topping[]" name="mush">Fresh Mushrooms<br>
+                            <input type="checkbox" id="topping[]" name="green_pepp">Green Bell Pepper<br>
+                            <input type="checkbox" id="topping[]" name="onion">Onions<br>
+                            <input type="checkbox" id="topping[]" name="red_pepp">Roasted Red Peppers<br>
+                            <input type="checkbox" id="topping[]" name="hot_pepp">Hot Cherry Peppers<br>
+                            <input type="checkbox" id="topping[]" name="black_olives">Black Olives<br>
+                            <input type="checkbox" id="topping[]" name="kala_olvies">Kalamata Olives<br>
+                            <input type="checkbox" id="topping[]" name="garlic">Freshly Minced Garlic<br>
+                            <input type="checkbox" id="topping[]" name="rico_cheese">Ricotta Cheese<br>
+                            <input type="checkbox" id="topping[]" name="fish">Anchovies<br>
+                            <input type="checkbox" id="topping[]" name="clams">Clams<br>
+                            <input type="checkbox" id="topping[]" name="basil">Fresh Basil<br>
+                            <input type="checkbox" id="topping[]" name="arti">Artichoke<br>
+                            <input type="checkbox" id="topping[]" name="ex_cheese">Extra Cheese<br><br>
+                        <label for="fname">First Name</label><br>
+                        <input type="text" id="fname" name="fname"><br>
+                        <label for="address">Address</label><br>
+                        <input type="text" id="address" name="address"><br>
+                        <label for="phoneNum">Phone Number</label><br>
+                        <input type="text" id="phoneNum" name="phoneNum"><br>
+                        <input type="submit" value="Submit" id="submit"><br>
+                    </form>
+                </div>
+            </div>
+    </body>
+    <footer>
+        <a href="https://github.com/BkayCCP"></a>
+    </footer>
+</html>

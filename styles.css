@@ -1,0 +1,27 @@
+.container{
+    display:grid;
+    background-color:purple;
+    padding: 10px;
+}
+.container div{
+    background-color:white;
+    border: 1px solid black;
+    padding: 10px;
+    font-size: 30px;
+    text-align: center;
+}
+.item1{
+    grid-column:1 / span 3;
+}
+h2{
+    font-family:cursive;
+}
+#submit:hover {
+    background-color:blueviolet;
+    color:white;
+}
+img:hover{
+    border-width:10px;
+    border-color:purple;
+    border-style:solid;
+}
